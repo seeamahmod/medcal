@@ -67,7 +67,7 @@ export default function Offers() {
         <motion.a
           href="#products"
           {...cardMotion(0.12)}
-          className="group relative flex h-[246px] w-full flex-1 flex-col items-start justify-between overflow-clip rounded-[32px] bg-[#eaedf9] p-6 md:p-8"
+          className="group relative flex h-[246px] w-full flex-1 md:max-lg:min-h-[246px] flex-col items-start justify-between overflow-clip rounded-[32px] bg-[#eaedf9] p-6 md:p-8"
         >
           <div className={`pointer-events-none absolute inset-0 ${mobileScale}`}>
           <div className="absolute top-[204px] right-[51px] h-[10px] w-[130px]">
@@ -103,7 +103,7 @@ export default function Offers() {
         <motion.a
           href="#products"
           {...cardMotion(0.24)}
-          className="group relative flex h-[246px] w-full flex-1 flex-col items-start justify-between overflow-clip rounded-[32px] bg-[#f7efe0] p-6 md:p-8"
+          className="group relative flex h-[246px] w-full flex-1 md:max-lg:min-h-[246px] flex-col items-start justify-between overflow-clip rounded-[32px] bg-[#f7efe0] p-6 md:p-8"
         >
           <div className={`pointer-events-none absolute inset-0 ${mobileScale}`}>
             <div className="absolute top-[200px] right-[56px] h-[10px] w-[130px]">
